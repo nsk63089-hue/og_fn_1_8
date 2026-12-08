@@ -1,0 +1,11 @@
+﻿cl : command line  warning D9025: overriding '/W3' with '/W4'
+  main.cpp
+C:\Users\mintyyy\Downloads\rahh\og_fn_1_8\src\main.cpp(12,9): warning C4005: 'NOMINMAX': macro redefinition
+      C:\Users\mintyyy\Downloads\rahh\og_fn_1_8\src\main.cpp(12,9):
+      'NOMINMAX' previously declared on the command line
+  
+C:\Users\mintyyy\Downloads\rahh\og_fn_1_8\src\main.cpp(13,9): warning C4005: 'WIN32_LEAN_AND_MEAN': macro redefinition
+      C:\Users\mintyyy\Downloads\rahh\og_fn_1_8\src\main.cpp(13,9):
+      'WIN32_LEAN_AND_MEAN' previously declared on the command line
+  
+  og_fn_1_8.vcxproj -> C:\Users\mintyyy\Downloads\rahh\og_fn_1_8\bin\Debug\og_fn_1_8.exe

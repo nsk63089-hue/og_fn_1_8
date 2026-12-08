@@ -1,0 +1,15 @@
+﻿cl : command line  warning D9025: overriding '/W3' with '/W4'
+  main.cpp
+C:\Users\mintyyy\Downloads\rahh\og_fn_1040\src\main.cpp(13,9): warning C4005: 'NOMINMAX': macro redefinition
+      C:\Users\mintyyy\Downloads\rahh\og_fn_1040\src\main.cpp(13,9):
+      'NOMINMAX' previously declared on the command line
+  
+C:\Users\mintyyy\Downloads\rahh\og_fn_1040\src\main.cpp(14,9): warning C4005: 'WIN32_LEAN_AND_MEAN': macro redefinition
+      C:\Users\mintyyy\Downloads\rahh\og_fn_1040\src\main.cpp(14,9):
+      'WIN32_LEAN_AND_MEAN' previously declared on the command line
+  
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 272 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  og_fn_1040.vcxproj -> C:\Users\mintyyy\Downloads\rahh\og_fn_1040\bin\Release\og_fn_1040.exe
